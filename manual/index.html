@@ -1,0 +1,1144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manual do Usuário — Rastreador OneBlock 4G</title>
+<meta name="description" content="Manual de instruções e instalação do Rastreador GPS/GPRS/4G/LTE OneBlock 4G.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════════ CAPA ═══ -->
+<section class="page cover">
+  <div class="grid-lines"></div>
+  <div class="glow"></div>
+
+  <div class="cover-inner">
+    <span class="eyebrow">GPS · GPRS · 4G · LTE</span>
+
+    <h1>Manual<br>do <span>Usuário</span></h1>
+
+    <p class="subtitle">Rastreador veicular OneBlock 4G — instalação, configuração e operação.</p>
+
+    <div class="chips">
+      <span class="chip">4G / 2G</span>
+      <span class="chip">DC 9–90 V</span>
+      <span class="chip">Bloqueio por relé</span>
+      <span class="chip">Configuração via SMS</span>
+    </div>
+
+    <div class="device-art">
+      <svg viewBox="0 0 620 250" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;margin-top:14mm">
+        <defs>
+          <linearGradient id="devTop" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#2b3a57"/>
+            <stop offset="1" stop-color="#151d31"/>
+          </linearGradient>
+          <linearGradient id="devEdge" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#48e6cd" stop-opacity=".9"/>
+            <stop offset="1" stop-color="#1462f5" stop-opacity=".5"/>
+          </linearGradient>
+        </defs>
+
+        <!-- chicote -->
+        <path d="M60 128 C110 128 120 108 170 108" stroke="#e02424" stroke-width="5" stroke-linecap="round"/>
+        <path d="M60 138 C110 138 120 124 170 124" stroke="#1f2430" stroke-width="5" stroke-linecap="round"/>
+        <path d="M60 148 C110 148 120 140 170 140" stroke="#f97316" stroke-width="5" stroke-linecap="round"/>
+        <path d="M60 158 C110 158 120 156 170 156" stroke="#eab308" stroke-width="5" stroke-linecap="round"/>
+        <rect x="20" y="118" width="44" height="50" rx="8" fill="#243149" stroke="#3d4d6d" stroke-width="2"/>
+
+        <!-- corpo -->
+        <rect x="168" y="66" width="384" height="132" rx="22" fill="url(#devTop)" stroke="#3d4d6d" stroke-width="2"/>
+        <rect x="182" y="80" width="356" height="104" rx="14" stroke="#3a4a68" stroke-width="1.5" stroke-dasharray="4 6"/>
+
+        <!-- leds -->
+        <circle cx="222" cy="132" r="8" fill="#e02424"/>
+        <circle cx="222" cy="132" r="15" fill="#e02424" opacity=".22"/>
+        <circle cx="262" cy="132" r="8" fill="#2f6dff"/>
+        <circle cx="262" cy="132" r="15" fill="#2f6dff" opacity=".22"/>
+        <circle cx="302" cy="132" r="8" fill="#eab308"/>
+        <circle cx="302" cy="132" r="15" fill="#eab308" opacity=".22"/>
+
+        <text x="350" y="126" fill="#e8eefc" font-family="Inter, sans-serif" font-size="26" font-weight="800" letter-spacing="1">ONEBLOCK</text>
+        <text x="350" y="152" fill="#48e6cd" font-family="Inter, sans-serif" font-size="17" font-weight="700" letter-spacing="6">4G LTE</text>
+
+        <rect x="168" y="192" width="384" height="6" rx="3" fill="url(#devEdge)"/>
+      </svg>
+    </div>
+
+    <div class="cover-notice">
+      <div class="ico">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f7c76b" stroke-width="2.4" stroke-linecap="round">
+          <path d="M12 8v5"/><path d="M12 17h.01"/>
+          <path d="M10.3 3.9 2.4 17.5A2 2 0 0 0 4.1 20.5h15.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div>
+        <strong>Leia antes de instalar</strong>
+        <p>Por favor, leia este manual de instruções e instalação com atenção. A instalação precisa ser efetuada por pessoas com experiência em instalação de rastreadores.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="cover-foot">
+    <div>Rastreador GPS / GPRS / 4G / LTE</div>
+    <div>OneBlock 4G · Manual do Usuário</div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════ SUMÁRIO ═══ -->
+<section class="page">
+  <header class="page-head">
+    <div class="brand"><span class="dot"></span> OneBlock 4G · Manual do Usuário</div>
+    <div class="tag">Sumário</div>
+  </header>
+
+  <div class="section-title">
+    <div class="n">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round">
+        <path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h10"/>
+      </svg>
+    </div>
+    <div>
+      <h2>Sumário</h2>
+      <p class="lead">Rastreador GPS / GPRS / 4G / LTE</p>
+    </div>
+  </div>
+
+  <div class="toc">
+    <div class="toc-item">
+      <div class="n">1</div>
+      <div><div class="t">Aparência</div><div class="d">Dimensões do equipamento e chicote</div></div>
+      <div class="fill"></div><div class="p">03</div>
+    </div>
+
+    <div class="toc-item">
+      <div class="n">2</div>
+      <div><div class="t">Características do rastreador</div><div class="d">Recursos, alarmes e conectividade</div></div>
+      <div class="fill"></div><div class="p">04</div>
+    </div>
+
+    <div class="toc-item">
+      <div class="n">3</div>
+      <div><div class="t">Conexão de fio</div><div class="d">Chicote e LEDs de status</div></div>
+      <div class="fill"></div><div class="p">05</div>
+    </div>
+    <div class="toc-sub">
+      <span>3.1 Descrição do conector</span>
+      <span>3.2 Status da fonte de alimentação</span>
+      <span>3.3 Status GSM</span>
+      <span>3.4 Status do GPS</span>
+    </div>
+
+    <div class="toc-item">
+      <div class="n">4</div>
+      <div><div class="t">Instalação do produto</div><div class="d">Diagrama, etapas e verificações</div></div>
+      <div class="fill"></div><div class="p">06</div>
+    </div>
+    <div class="toc-sub">
+      <span>4.1 Diagrama de instalação</span>
+      <span>4.2 Etapas de instalação</span>
+      <span>4.3 Precauções de instalação</span>
+      <span>4.4 Diagrama de instalação do cartão SIM</span>
+      <span>4.5 Verificações após instalação</span>
+    </div>
+
+    <div class="toc-item">
+      <div class="n">5</div>
+      <div><div class="t">Solução de problemas</div><div class="d">Diagnóstico rápido e correções</div></div>
+      <div class="fill"></div><div class="p">10</div>
+    </div>
+
+    <div class="toc-item">
+      <div class="n">6</div>
+      <div><div class="t">Especificações técnicas</div><div class="d">Ficha técnica completa</div></div>
+      <div class="fill"></div><div class="p">11</div>
+    </div>
+
+    <div class="toc-item">
+      <div class="n">7</div>
+      <div><div class="t">Configurações via SMS</div><div class="d">Comandos de rede, servidor e bloqueio</div></div>
+      <div class="fill"></div><div class="p">12</div>
+    </div>
+    <div class="toc-sub">
+      <span>7.1 Rede e servidor</span>
+      <span>7.2 Fuso horário e transmissão</span>
+      <span>7.3 Manutenção e bloqueio</span>
+      <span>7.4 Consultas por SMS</span>
+    </div>
+  </div>
+
+  <div class="callout info mt-6">
+    <div class="ico">i</div>
+    <div class="body">
+      <strong>Antes de começar</strong>
+      <p>Por favor! Leia este manual de instruções e instalação com atenção. Mantenha-o à mão durante toda a instalação e guarde-o para consultas futuras.</p>
+    </div>
+  </div>
+
+  <footer class="page-foot">
+    <div>Rastreador GPS / GPRS / 4G / LTE · OneBlock 4G</div>
+    <div class="num">02</div>
+  </footer>
+</section>
+
+<!-- ═══════════════════════════════════════════════ 1 · APARÊNCIA ═══ -->
+<section class="page">
+  <header class="page-head">
+    <div class="brand"><span class="dot"></span> OneBlock 4G · Manual do Usuário</div>
+    <div class="tag">Capítulo 1</div>
+  </header>
+
+  <div class="section-title">
+    <div class="n">1</div>
+    <div>
+      <h2>Aparência</h2>
+      <p class="lead">Dimensões externas do equipamento e do chicote</p>
+    </div>
+  </div>
+
+  <div class="art">
+    <svg viewBox="0 0 680 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="ar" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+          <path d="M0 0.6 L8.4 4.5 L0 8.4 z" fill="#55617a"/>
+        </marker>
+        <marker id="al" markerWidth="9" markerHeight="9" refX="1" refY="4.5" orient="auto">
+          <path d="M8.4 0.6 L0 4.5 L8.4 8.4 z" fill="#55617a"/>
+        </marker>
+        <linearGradient id="topFace" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#f8fafd"/>
+          <stop offset="1" stop-color="#e4e9f2"/>
+        </linearGradient>
+        <linearGradient id="sideFace" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#eef2f8"/>
+          <stop offset="1" stop-color="#d7dEEA"/>
+        </linearGradient>
+      </defs>
+
+      <!-- ····· vista superior ····· -->
+      <text x="150" y="36" fill="#7c879c" font-family="Inter, sans-serif" font-size="13" font-weight="700" letter-spacing="1.6">VISTA SUPERIOR</text>
+
+      <rect x="150" y="50" width="340" height="145" rx="20" fill="url(#topFace)" stroke="#aab3c4" stroke-width="2"/>
+      <rect x="164" y="64" width="312" height="117" rx="13" stroke="#c6cddb" stroke-width="1.4" stroke-dasharray="5 6"/>
+
+      <circle cx="200" cy="122" r="7" fill="#e02424"/>
+      <circle cx="232" cy="122" r="7" fill="#2563eb"/>
+      <circle cx="264" cy="122" r="7" fill="#eab308"/>
+
+      <text x="300" y="115" fill="#24304a" font-family="Inter, sans-serif" font-size="23" font-weight="800" letter-spacing=".5">ONEBLOCK</text>
+      <text x="300" y="140" fill="#1462f5" font-family="Inter, sans-serif" font-size="15" font-weight="700" letter-spacing="5">4G LTE</text>
+
+      <!-- chicote -->
+      <path d="M60 104 C100 104 112 96 150 96" stroke="#e02424" stroke-width="6" stroke-linecap="round"/>
+      <path d="M60 116 C100 116 112 112 150 112" stroke="#1f2430" stroke-width="6" stroke-linecap="round"/>
+      <path d="M60 128 C100 128 112 130 150 130" stroke="#f97316" stroke-width="6" stroke-linecap="round"/>
+      <path d="M60 140 C100 140 112 146 150 146" stroke="#eab308" stroke-width="6" stroke-linecap="round"/>
+      <rect x="26" y="94" width="38" height="52" rx="8" fill="#e9edf4" stroke="#aab3c4" stroke-width="2"/>
+      <text x="12" y="170" fill="#24304a" font-family="Inter, sans-serif" font-size="14" font-weight="700">Chicote</text>
+
+      <!-- cota largura 3,4 cm -->
+      <line x1="516" y1="50" x2="516" y2="195" stroke="#55617a" stroke-width="1.6" marker-start="url(#al)" marker-end="url(#ar)"/>
+      <line x1="494" y1="50" x2="524" y2="50" stroke="#c6cddb" stroke-width="1.2"/>
+      <line x1="494" y1="195" x2="524" y2="195" stroke="#c6cddb" stroke-width="1.2"/>
+      <text x="532" y="128" fill="#24304a" font-family="Inter, sans-serif" font-size="16" font-weight="700">3,4 cm</text>
+
+      <!-- cota comprimento 7,9 cm -->
+      <line x1="150" y1="222" x2="490" y2="222" stroke="#55617a" stroke-width="1.6" marker-start="url(#al)" marker-end="url(#ar)"/>
+      <line x1="150" y1="200" x2="150" y2="230" stroke="#c6cddb" stroke-width="1.2"/>
+      <line x1="490" y1="200" x2="490" y2="230" stroke="#c6cddb" stroke-width="1.2"/>
+      <text x="292" y="245" fill="#24304a" font-family="Inter, sans-serif" font-size="16" font-weight="700">7,9 cm</text>
+
+      <!-- ····· vista lateral ····· -->
+      <text x="150" y="290" fill="#7c879c" font-family="Inter, sans-serif" font-size="13" font-weight="700" letter-spacing="1.6">VISTA LATERAL</text>
+
+      <rect x="150" y="302" width="340" height="60" rx="12" fill="url(#sideFace)" stroke="#aab3c4" stroke-width="2"/>
+      <line x1="150" y1="332" x2="490" y2="332" stroke="#c6cddb" stroke-width="1.4"/>
+
+      <line x1="516" y1="302" x2="516" y2="362" stroke="#55617a" stroke-width="1.6" marker-start="url(#al)" marker-end="url(#ar)"/>
+      <line x1="494" y1="302" x2="524" y2="302" stroke="#c6cddb" stroke-width="1.2"/>
+      <line x1="494" y1="362" x2="524" y2="362" stroke="#c6cddb" stroke-width="1.2"/>
+      <text x="532" y="338" fill="#24304a" font-family="Inter, sans-serif" font-size="16" font-weight="700">1,4 cm</text>
+    </svg>
+  </div>
+  <p class="art-caption">Medidas externas aproximadas do rastreador OneBlock 4G.</p>
+
+  <div class="spec-strip mt-6">
+    <div class="item"><div class="k">Comprimento</div><div class="v">7,9 <span class="u">cm</span></div></div>
+    <div class="item"><div class="k">Largura</div><div class="v">3,4 <span class="u">cm</span></div></div>
+    <div class="item"><div class="k">Altura</div><div class="v">1,4 <span class="u">cm</span></div></div>
+    <div class="item"><div class="k">Tamanho nominal</div><div class="v">80×39×17 <span class="u">mm</span></div></div>
+  </div>
+
+  <footer class="page-foot">
+    <div>1 · Aparência</div>
+    <div class="num">03</div>
+  </footer>
+</section>
+
+<!-- ═════════════════════════════════════════ 2 · CARACTERÍSTICAS ═══ -->
+<section class="page">
+  <header class="page-head">
+    <div class="brand"><span class="dot"></span> OneBlock 4G · Manual do Usuário</div>
+    <div class="tag">Capítulo 2</div>
+  </header>
+
+  <div class="section-title">
+    <div class="n">2</div>
+    <div>
+      <h2>Características do rastreador</h2>
+      <p class="lead">Conectividade, entradas e saídas, alarmes e recursos de operação</p>
+    </div>
+  </div>
+
+  <div class="spec-strip">
+    <div class="item"><div class="k">Modelo</div><div class="v">4G <span class="u">/ 2G</span></div></div>
+    <div class="item"><div class="k">Modem</div><div class="v">A7670SA</div></div>
+    <div class="item"><div class="k">Alimentação</div><div class="v">9–90 <span class="u">V DC</span></div></div>
+    <div class="item"><div class="k">Bateria interna</div><div class="v">150 <span class="u">mAh</span></div></div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card tint">
+      <h4 class="mini">Conectividade</h4>
+      <ul class="feature-list">
+        <li>Modelo 4G / 2G</li>
+        <li>Modem SIMCOM A7670SA</li>
+        <li>Frequências GSM 850 / 900 / 1800 / 1900 MHz</li>
+        <li>Bandas LTE-FDD B1 / B2 / B3 / B4 / B5 / B7 / B8 / B28 / B66</li>
+        <li>Antenas GPS e GSM internas</li>
+        <li>Slot para micro chip / SIM card</li>
+      </ul>
+
+      <h4 class="mini" style="margin-top:5mm">Elétrica e mecânica</h4>
+      <ul class="feature-list">
+        <li>Tensão de entrada: DC 9 a 90 volts</li>
+        <li>Bateria interna de 150 mAh</li>
+        <li>Chave on/off da bateria interna</li>
+        <li>Tamanho: 80 × 39 × 17 mm</li>
+        <li>3 LEDs / luzes de status: energia, GPS e GSM</li>
+      </ul>
+    </div>
+
+    <div class="card tint">
+      <h4 class="mini">Entradas e saídas</h4>
+      <ul class="feature-list">
+        <li>1 saída negativa para bloqueio e desbloqueio</li>
+        <li>1 entrada positiva pós-chave ACC+</li>
+      </ul>
+
+      <h4 class="mini" style="margin-top:5mm">Operação</h4>
+      <ul class="feature-list">
+        <li>Configuração via SMS e plataforma</li>
+        <li>Envio de posições temporizadas configuráveis</li>
+        <li>Envio de posições por ângulo</li>
+        <li>Modo sleep com desligamento de LEDs</li>
+      </ul>
+
+      <h4 class="mini" style="margin-top:5mm">Alarmes</h4>
+      <ul class="feature-list">
+        <li>Alarme por corte de energia</li>
+        <li>Alarme de bateria interna fraca</li>
+        <li>Alarme por vibração e movimento</li>
+        <li>Alarme de excesso de velocidade</li>
+      </ul>
+    </div>
+  </div>
+
+  <footer class="page-foot">
+    <div>2 · Características do rastreador</div>
+    <div class="num">04</div>
+  </footer>
+</section>
+
+<!-- ══════════════════════════════════════════ 3 · CONEXÃO DE FIO ═══ -->
+<section class="page">
+  <header class="page-head">
+    <div class="brand"><span class="dot"></span> OneBlock 4G · Manual do Usuário</div>
+    <div class="tag">Capítulo 3</div>
+  </header>
+
+  <div class="section-title">
+    <div class="n">3</div>
+    <div>
+      <h2>Conexão de fio</h2>
+      <p class="lead">Chicote do equipamento e leitura dos LEDs de status</p>
+    </div>
+  </div>
+
+  <h3 class="sub"><span class="idx">3.1</span> Descrição do conector</h3>
+
+  <div class="grid-art">
+    <table class="data">
+      <thead>
+        <tr><th>Fio do chicote</th><th>Significado</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="k"><span class="wire"><span class="swatch sw-red"></span> VERMELHO</span></td>
+          <td>Positivo (9–90 V)</td>
+        </tr>
+        <tr>
+          <td class="k"><span class="wire"><span class="swatch sw-black"></span> PRETO</span></td>
+          <td>Negativo</td>
+        </tr>
+        <tr>
+          <td class="k"><span class="wire"><span class="swatch sw-orange"></span> LARANJA</span></td>
+          <td>Linha ACC pós-chave</td>
+        </tr>
+        <tr>
+          <td class="k"><span class="wire"><span class="swatch sw-yellow"></span> AMARELO</span></td>
+          <td>Saída de bloqueio</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="art">
+      <svg viewBox="0 0 320 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="150" y="46" width="150" height="108" rx="16" fill="#f2f5fa" stroke="#aab3c4" stroke-width="2"/>
+        <circle cx="180" cy="100" r="6" fill="#e02424"/>
+        <circle cx="204" cy="100" r="6" fill="#2563eb"/>
+        <circle cx="228" cy="100" r="6" fill="#eab308"/>
+        <text x="248" y="105" fill="#7c879c" font-family="Inter, sans-serif" font-size="11" font-weight="700">LEDs</text>
+
+        <path d="M28 62 C80 62 96 74 150 74" stroke="#e02424" stroke-width="7" stroke-linecap="round"/>
+        <path d="M28 88 C80 88 96 92 150 92" stroke="#1f2430" stroke-width="7" stroke-linecap="round"/>
+        <path d="M28 114 C80 114 96 110 150 110" stroke="#f97316" stroke-width="7" stroke-linecap="round"/>
+        <path d="M28 140 C80 140 96 128 150 128" stroke="#eab308" stroke-width="7" stroke-linecap="round"/>
+
+        <text x="22" y="52" fill="#24304a" font-family="Inter, sans-serif" font-size="11" font-weight="700">VERMELHO</text>
+        <text x="22" y="78" fill="#24304a" font-family="Inter, sans-serif" font-size="11" font-weight="700">PRETO</text>
+        <text x="22" y="104" fill="#24304a" font-family="Inter, sans-serif" font-size="11" font-weight="700">LARANJA</text>
+        <text x="22" y="130" fill="#24304a" font-family="Inter, sans-serif" font-size="11" font-weight="700">AMARELO</text>
+
+        <rect x="196" y="164" width="58" height="20" rx="10" fill="#e5eeff" stroke="#bcd3ff"/>
+        <text x="205" y="178" fill="#0a4bd4" font-family="Inter, sans-serif" font-size="10" font-weight="700">CHICOTE</text>
+      </svg>
+    </div>
+  </div>
+
+  <h3 class="sub"><span class="idx">3.2 – 3.4</span> LEDs de status</h3>
+
+  <div class="led-grid">
+    <div class="led-card">
+      <div class="top">
+        <span class="bulb red"></span>
+        <div>
+          <div class="color">Vermelho</div>
+          <div class="name">Energia</div>
+        </div>
+      </div>
+      <p class="state mb-0"><b>Aceso direto:</b> ligado e carregando.</p>
+    </div>
+
+    <div class="led-card">
+      <div class="top">
+        <span class="bulb blue"></span>
+        <div>
+          <div class="color">Azul</div>
+          <div class="name">GPS</div>
+        </div>
+      </div>
+      <p class="state mb-0"><b>Aceso direto:</b> visada GPS válida.</p>
+    </div>
+
+    <div class="led-card">
+      <div class="top">
+        <span class="bulb yellow"></span>
+        <div>
+          <div class="color">Amarelo</div>
+          <div class="name">GSM</div>
+        </div>
+      </div>
+      <p class="state mb-0"><b>Aceso direto:</b> conectado.</p>
+    </div>
+  </div>
+
+  <div class="callout info">
+    <div class="ico">i</div>
+    <div class="body">
+      <strong>Como interpretar os LEDs</strong>
+      <p>As duas luzes de status (azul e amarelo) devem estar estáveis, pois representam se o rastreador está funcionando normalmente ou não.</p>
+      <p>Depois de cerca de <b>4 minutos</b>, os LEDs entrarão em standby (apagarão) para economizar o consumo de energia.</p>
+    </div>
+  </div>
+
+  <div class="callout tip">
+    <div class="ico">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M9 21h6"/><path d="M10 17h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.3 1.1 2.2h5c.1-.9.5-1.7 1.1-2.2A6 6 0 0 0 12 3z"/>
+      </svg>
+    </div>
+    <div class="body">
+      <strong>Chave de bateria interna</strong>
+      <p>O equipamento possui uma chave <b>on/off</b> para a bateria interna. Ela deve estar ligada antes do uso — consulte o item 4.4.</p>
+    </div>
+  </div>
+
+  <footer class="page-foot">
+    <div>3 · Conexão de fio</div>
+    <div class="num">05</div>
+  </footer>
+</section>
+
+<!-- ═══════════════════════════════════ 4.1 · DIAGRAMA DE INSTALAÇÃO ═══ -->
+<section class="page">
+  <header class="page-head">
+    <div class="brand"><span class="dot"></span> OneBlock 4G · Manual do Usuário</div>
+    <div class="tag">Capítulo 4</div>
+  </header>
+
+  <div class="section-title">
+    <div class="n">4</div>
+    <div>
+      <h2>Instalação do produto</h2>
+      <p class="lead">Diagrama elétrico, etapas, precauções e verificações finais</p>
+    </div>
+  </div>
+
+  <h3 class="sub"><span class="idx">4.1</span> Diagrama de instalação</h3>
+
+  <div class="art">
+    <svg viewBox="0 0 760 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- ····· rastreador ····· -->
+      <rect x="40" y="180" width="190" height="120" rx="18" fill="#f2f5fa" stroke="#aab3c4" stroke-width="2"/>
+      <circle cx="76" cy="214" r="6" fill="#e02424"/>
+      <circle cx="98" cy="214" r="6" fill="#2563eb"/>
+      <circle cx="120" cy="214" r="6" fill="#eab308"/>
+      <text x="66" y="258" fill="#24304a" font-family="Inter, sans-serif" font-size="17" font-weight="800">ONEBLOCK</text>
+      <text x="66" y="280" fill="#1462f5" font-family="Inter, sans-serif" font-size="11" font-weight="700" letter-spacing="4">4G LTE</text>
+
+      <!-- ····· fios ····· -->
+      <path d="M230 205 H300 V62 H470" stroke="#e02424" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M230 228 H340 V92 H470" stroke="#1f2430" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M230 251 H390 V190 H470" stroke="#f97316" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M230 274 H430 V305 H470" stroke="#eab308" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <!-- ····· bateria ····· -->
+      <rect x="470" y="34" width="170" height="76" rx="12" fill="#fff" stroke="#aab3c4" stroke-width="2"/>
+      <text x="490" y="66" fill="#24304a" font-family="Inter, sans-serif" font-size="14" font-weight="800">BATERIA</text>
+      <text x="490" y="88" fill="#7c879c" font-family="Inter, sans-serif" font-size="11" font-weight="600">DC 9 – 90 V</text>
+      <text x="602" y="70" fill="#e02424" font-family="Inter, sans-serif" font-size="20" font-weight="800">+</text>
+      <text x="602" y="96" fill="#1f2430" font-family="Inter, sans-serif" font-size="20" font-weight="800">–</text>
+
+      <!-- terra ligado ao negativo -->
+      <path d="M640 92 H698 V118" stroke="#1f2430" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="678" y1="120" x2="718" y2="120" stroke="#1f2430" stroke-width="4" stroke-linecap="round"/>
+      <line x1="685" y1="130" x2="711" y2="130" stroke="#1f2430" stroke-width="4" stroke-linecap="round"/>
+      <line x1="692" y1="140" x2="704" y2="140" stroke="#1f2430" stroke-width="4" stroke-linecap="round"/>
+      <text x="652" y="162" fill="#24304a" font-family="Inter, sans-serif" font-size="11" font-weight="700">TERRA / GND</text>
+
+      <!-- ····· pós-chave ····· -->
+      <rect x="470" y="162" width="170" height="58" rx="12" fill="#fff" stroke="#aab3c4" stroke-width="2"/>
+      <text x="490" y="188" fill="#24304a" font-family="Inter, sans-serif" font-size="13" font-weight="800">PÓS-CHAVE</text>
+      <text x="490" y="208" fill="#c2600c" font-family="Inter, sans-serif" font-size="13" font-weight="800">ACC ON</text>
+      <circle cx="608" cy="192" r="13" fill="#fff" stroke="#aab3c4" stroke-width="2"/>
+      <path d="M601 192 h14" stroke="#f97316" stroke-width="3" stroke-linecap="round"/>
+
+      <!-- ····· relé ····· -->
+      <rect x="470" y="268" width="230" height="96" rx="12" fill="#fff" stroke="#aab3c4" stroke-width="2"/>
+      <text x="490" y="296" fill="#24304a" font-family="Inter, sans-serif" font-size="13" font-weight="800">RELÉ DE BLOQUEIO</text>
+      <text x="490" y="320" fill="#7c879c" font-family="Inter, sans-serif" font-size="10.5" font-weight="700">Pino 86 ← fio amarelo</text>
+      <text x="490" y="338" fill="#7c879c" font-family="Inter, sans-serif" font-size="10.5" font-weight="700">12 V: carros e motos</text>
+      <text x="490" y="354" fill="#7c879c" font-family="Inter, sans-serif" font-size="10.5" font-weight="700">24 V: caminhões</text>
+
+      <!-- ····· bomba de combustível ····· -->
+      <path d="M560 364 V412" stroke="#55617a" stroke-width="4" stroke-linecap="round"/>
+      <rect x="470" y="412" width="230" height="56" rx="12" fill="#fff" stroke="#aab3c4" stroke-width="2"/>
+      <text x="490" y="436" fill="#24304a" font-family="Inter, sans-serif" font-size="13" font-weight="800">BOMBA DE COMBUSTÍVEL</text>
+      <text x="490" y="456" fill="#7c879c" font-family="Inter, sans-serif" font-size="10.5" font-weight="700">Fio identificado, testado e cortado</text>
+
+      <!-- terminais macho / fêmea -->
+      <rect x="576" y="370" width="76" height="18" rx="9" fill="#e5eeff" stroke="#bcd3ff"/>
+      <text x="584" y="383" fill="#0a4bd4" font-family="Inter, sans-serif" font-size="9" font-weight="700">TERM. MACHO</text>
+      <rect x="576" y="392" width="76" height="18" rx="9" fill="#d8f7f1" stroke="#a8e8dd"/>
+      <text x="584" y="405" fill="#067f6c" font-family="Inter, sans-serif" font-size="9" font-weight="700">TERM. FÊMEA</text>
+
+      <!-- ····· chave da bateria interna ····· -->
+      <rect x="40" y="316" width="190" height="52" rx="10" fill="#fbfcfe" stroke="#c6cddb" stroke-width="1.6"/>
+      <text x="56" y="338" fill="#55617a" font-family="Inter, sans-serif" font-size="10" font-weight="700">CHAVE DA BATERIA INTERNA</text>
+      <rect x="56" y="346" width="40" height="16" rx="8" fill="#22c55e"/>
+      <circle cx="88" cy="354" r="6" fill="#fff"/>
+      <text x="104" y="359" fill="#15803d" font-family="Inter, sans-serif" font-size="10" font-weight="800">ON</text>
+
+      <!-- ····· legenda ····· -->
+      <line x1="42" y1="404" x2="66" y2="404" stroke="#e02424" stroke-width="5" stroke-linecap="round"/>
+      <text x="76" y="408" fill="#24304a" font-family="Inter, sans-serif" font-size="11" font-weight="600">VERMELHO — positivo (9–90 V)</text>
+
+      <line x1="42" y1="426" x2="66" y2="426" stroke="#1f2430" stroke-width="5" stroke-linecap="round"/>
+      <text x="76" y="430" fill="#24304a" font-family="Inter, sans-serif" font-size="11" font-weight="600">PRETO — negativo / terra</text>
+
+      <line x1="42" y1="448" x2="66" y2="448" stroke="#f97316" stroke-width="5" stroke-linecap="round"/>
+      <text x="76" y="452" fill="#24304a" font-family="Inter, sans-serif" font-size="11" font-weight="600">LARANJA — linha ACC pós-chave</text>
+
+      <line x1="42" y1="470" x2="66" y2="470" stroke="#eab308" stroke-width="5" stroke-linecap="round"/>
+      <text x="76" y="474" fill="#24304a" font-family="Inter, sans-serif" font-size="11" font-weight="600">AMARELO — saída de bloqueio</text>
+    </svg>
+  </div>
+  <p class="art-caption">Esquema de ligação do rastreador: alimentação, terra, linha pós-chave ACC e saída de bloqueio.</p>
+
+  <div class="callout danger mt-6">
+    <div class="ico">!</div>
+    <div class="body">
+      <strong>Atenção</strong>
+      <p>Verifique e utilize um relé correto para o bloqueio. Normalmente, para carros e motos são <b>12 volts</b> e para caminhões <b>24 volts</b>.</p>
+    </div>
+  </div>
+
+  <footer class="page-foot">
+    <div>4.1 · Diagrama de instalação</div>
+    <div class="num">06</div>
+  </footer>
+</section>
+
+<!-- ══════════════════════════════════════ 4.2 · ETAPAS DE INSTALAÇÃO ═══ -->
+<section class="page">
+  <header class="page-head">
+    <div class="brand"><span class="dot"></span> OneBlock 4G · Manual do Usuário</div>
+    <div class="tag">Capítulo 4</div>
+  </header>
+
+  <h3 class="sub mt-0"><span class="idx">4.2</span> Etapas de instalação</h3>
+
+  <div class="callout warn">
+    <div class="ico">!</div>
+    <div class="body">
+      <strong>Atenção</strong>
+      <p>Antes de inserir o chip, desligue a chave de bateria; insira o chip, ligue a chave de bateria e conecte ao cabo de alimentação.</p>
+    </div>
+  </div>
+
+  <h4 class="mini mt-6">Etapa A · Ligações elétricas</h4>
+  <ol class="steps brand">
+    <li>Conecte o fio <b>VERMELHO</b> no polo positivo da bateria (+).</li>
+    <li>Conecte o fio <b>PRETO</b> no polo negativo da bateria (−) TERRA/GND.</li>
+    <li>Conecte o fio <b>LARANJA</b> na linha pós-chave ACC+.</li>
+    <li>Identifique, teste e corte o fio utilizado para bloqueio. Efetue os testes e verifique as tensões com multímetro.</li>
+    <li>Monte o relé de bloqueio e ligue o fio <b>AMARELO</b> no pino 86.</li>
+  </ol>
+
+  <div class="callout danger">
+    <div class="ico">!</div>
+    <div class="body">
+      <strong>Atenção</strong>
+      <p>Verifique e utilize um relé correto para o bloqueio, normalmente para carros e motos são 12 volts e caminhões 24 volts.</p>
+    </div>
+  </div>
+
+  <h4 class="mini mt-6">Etapa B · Chip e fixação</h4>
+  <ol class="steps accent">
+    <li>Abra a tampa do rastreador, insira o <b>chip micro SIM card</b> e ligue a chave de bateria interna.</li>
+    <li>Verifique se o chip a ser utilizado está com os serviços de <b>SMS e GPRS</b> ativados.</li>
+    <li>Verifique se, ao ligar o equipamento, os LEDs acendem. Utilize este manual para verificar o status dos LEDs.</li>
+    <li>Escolha o local de instalação e fixe o equipamento com fitas ou presilhas.</li>
+  </ol>
+
+  <div class="callout warn">
+    <div class="ico">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6"/><path d="M22 11h-6"/>
+      </svg>
+    </div>
+    <div class="body">
+      <strong>Instalação profissional</strong>
+      <p>A instalação precisa ser efetuada por pessoas com experiência em instalação de rastreadores.</p>
+    </div>
+  </div>
+
+  <footer class="page-foot">
+    <div>4.2 · Etapas de instalação</div>
+    <div class="num">07</div>
+  </footer>
+</section>
+
+<!-- ═══════════════════════════════════════ 4.3 · PRECAUÇÕES ═══ -->
+<section class="page">
+  <header class="page-head">
+    <div class="brand"><span class="dot"></span> OneBlock 4G · Manual do Usuário</div>
+    <div class="tag">Capítulo 4</div>
+  </header>
+
+  <h3 class="sub mt-0"><span class="idx">4.3</span> Precauções de instalação</h3>
+
+  <ol class="steps">
+    <li>O dispositivo deve ser instalado em algum lugar à prova d'água e que fique escondido.</li>
+    <li>Por favor, ligue o interruptor da bateria do dispositivo antes de usá-lo.</li>
+    <li>Verifique os LEDs do dispositivo na parte de <b>cima</b>.</li>
+    <li>Fixe o rastreador com braçadeiras, presilhas, fita etc. com a parte da <b>frente para cima</b>.</li>
+  </ol>
+
+  <div class="grid-3 mt-6">
+    <div class="card tint" style="text-align:center">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1462f5" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom:2mm">
+        <path d="M12 2.7s6 6.3 6 10.3a6 6 0 0 1-12 0c0-4 6-10.3 6-10.3z"/>
+      </svg>
+      <div style="font-weight:800;font-size:9.5pt">À prova d'água</div>
+      <div class="muted" style="font-size:8pt">Local protegido da umidade</div>
+    </div>
+    <div class="card tint" style="text-align:center">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1462f5" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom:2mm">
+        <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/><path d="M3 3l18 18"/>
+      </svg>
+      <div style="font-weight:800;font-size:9.5pt">Oculto</div>
+      <div class="muted" style="font-size:8pt">Fora do alcance visual</div>
+    </div>
+    <div class="card tint" style="text-align:center">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1462f5" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom:2mm">
+        <path d="M12 20V5"/><path d="M6 11l6-6 6 6"/><path d="M4 21h16"/>
+      </svg>
+      <div style="font-weight:800;font-size:9.5pt">LEDs para cima</div>
+      <div class="muted" style="font-size:8pt">Frente voltada ao céu</div>
+    </div>
+  </div>
+
+  <h3 class="sub"><span class="idx">4.4</span> Diagrama de instalação do cartão SIM</h3>
+
+  <div class="art">
+    <svg viewBox="0 0 700 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="ar2" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+          <path d="M0 0.6 L8.4 4.5 L0 8.4 z" fill="#1462f5"/>
+        </marker>
+      </defs>
+
+      <!-- corpo aberto -->
+      <rect x="120" y="70" width="440" height="170" rx="18" fill="#f2f5fa" stroke="#aab3c4" stroke-width="2"/>
+      <rect x="140" y="90" width="400" height="130" rx="12" fill="#fff" stroke="#c6cddb" stroke-width="1.5" stroke-dasharray="5 6"/>
+
+      <!-- slot sim -->
+      <rect x="170" y="120" width="120" height="76" rx="8" fill="#eef2f8" stroke="#aab3c4" stroke-width="2"/>
+      <text x="176" y="212" fill="#24304a" font-family="Inter, sans-serif" font-size="12" font-weight="700">Slot SIM</text>
+
+      <!-- cartao sim -->
+      <path d="M182 132 h58 a8 8 0 0 1 8 8 v44 a8 8 0 0 1 -8 8 h-58 a8 8 0 0 1 -8 -8 v-32 z" fill="#ffd580" stroke="#d9a441" stroke-width="2"/>
+      <rect x="192" y="150" width="34" height="24" rx="4" fill="#e3b158" stroke="#c08f2f"/>
+
+      <line x1="150" y1="266" x2="252" y2="266" stroke="#1462f5" stroke-width="2.4" marker-end="url(#ar2)"/>
+      <text x="140" y="288" fill="#0a4bd4" font-family="Inter, sans-serif" font-size="13" font-weight="700">Insira o cartão SIM</text>
+
+      <!-- chave bateria interna -->
+      <rect x="326" y="124" width="94" height="68" rx="10" fill="#fbfcfe" stroke="#aab3c4" stroke-width="2"/>
+      <rect x="342" y="142" width="62" height="26" rx="13" fill="#e6ebf3" stroke="#c6cddb"/>
+      <circle cx="355" cy="155" r="9" fill="#22c55e"/>
+      <text x="336" y="186" fill="#15803d" font-family="Inter, sans-serif" font-size="11" font-weight="800">ON</text>
+      <text x="384" y="186" fill="#7c879c" font-family="Inter, sans-serif" font-size="11" font-weight="800">OFF</text>
+      <text x="316" y="112" fill="#24304a" font-family="Inter, sans-serif" font-size="12" font-weight="700">Chave bateria interna</text>
+
+      <!-- usb -->
+      <rect x="452" y="140" width="70" height="36" rx="7" fill="#eef2f8" stroke="#aab3c4" stroke-width="2"/>
+      <rect x="464" y="150" width="46" height="16" rx="4" fill="#c6cddb"/>
+      <text x="450" y="196" fill="#24304a" font-family="Inter, sans-serif" font-size="12" font-weight="700">Entrada USB</text>
+    </svg>
+  </div>
+  <p class="art-caption">Compartimento interno: slot do cartão SIM, chave da bateria interna (ON/OFF) e entrada USB.</p>
+
+  <footer class="page-foot">
+    <div>4.3 – 4.4 · Precauções e cartão SIM</div>
+    <div class="num">08</div>
+  </footer>
+</section>
+
+<!-- ══════════════════════════════════════ 4.5 · VERIFICAÇÕES ═══ -->
+<section class="page">
+  <header class="page-head">
+    <div class="brand"><span class="dot"></span> OneBlock 4G · Manual do Usuário</div>
+    <div class="tag">Capítulo 4</div>
+  </header>
+
+  <h3 class="sub mt-0"><span class="idx">4.5</span> Verificações após instalação</h3>
+
+  <ol class="steps brand">
+    <li>Depois de efetuada a instalação com a bateria do veículo (ou ativo a ser rastreado), o rastreador será ligado automaticamente e os LEDs ficarão acesos.</li>
+    <li>Para evitar que o dispositivo seja facilmente localizado por ladrões em caso de roubo, ou por terceiros em caso de sigilo, o local de instalação do aparelho deve ser um tanto quanto oculto.</li>
+    <li>Evite colocar o rastreador em locais ou fios que possam interferir no alarme do carro e em quaisquer outros dispositivos de comunicação do veículo.</li>
+    <li>Este rastreador foi construído tendo como base a comunicação através de GSM e antena GPS. Certifique-se de que não há nenhuma blindagem metálica ao redor do aparelho ou por cima dele, impedindo a fluente transmissão e obtenção de localização.</li>
+    <li>As duas luzes LED de status devem estar estáveis, pois representam se o rastreador está funcionando normalmente ou não.</li>
+    <li>Depois de cerca de 4 minutos, os LEDs entrarão em standby (apagarão) para economizar o consumo de energia.</li>
+  </ol>
+
+  <div class="callout tip mt-6">
+    <div class="ico">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 21s-7-4.4-7-10a7 7 0 1 1 14 0c0 5.6-7 10-7 10z"/><circle cx="12" cy="11" r="2.6"/>
+      </svg>
+    </div>
+    <div class="body">
+      <strong>Instalação discreta</strong>
+      <p>O rastreador deve ser instalado secretamente. Entre em contato com seu fornecedor para obter dicas profissionais sobre a instalação.</p>
+    </div>
+  </div>
+
+  <div class="card tint mt-6">
+    <h4 class="mini">Checklist final</h4>
+    <table class="data compact">
+      <thead>
+        <tr><th>Item</th><th>Condição esperada</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="k">Alimentação</td><td>LED de energia aceso — ligado e carregando</td></tr>
+        <tr><td class="k">Rede GSM</td><td>LED GSM aceso direto — conectado</td></tr>
+        <tr><td class="k">Localização</td><td>LED GPS aceso direto — visada GPS válida</td></tr>
+        <tr><td class="k">Posicionamento</td><td>Equipamento fixo, nivelado e com os LEDs voltados para cima</td></tr>
+        <tr><td class="k">Chave da bateria interna</td><td>Ligada (ON)</td></tr>
+        <tr><td class="k">Chip SIM</td><td>Inserido corretamente, com SMS e GPRS ativos</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <footer class="page-foot">
+    <div>4.5 · Verificações após instalação</div>
+    <div class="num">09</div>
+  </footer>
+</section>
+
+<!-- ══════════════════════════════ 5 · SOLUÇÃO DE PROBLEMAS ═══ -->
+<section class="page">
+  <header class="page-head">
+    <div class="brand"><span class="dot"></span> OneBlock 4G · Manual do Usuário</div>
+    <div class="tag">Capítulo 5</div>
+  </header>
+
+  <div class="section-title">
+    <div class="n">5</div>
+    <div>
+      <h2>Solução de problemas</h2>
+      <p class="lead">Diagnóstico rápido das ocorrências mais comuns</p>
+    </div>
+  </div>
+
+  <div class="trouble">
+    <div class="head">
+      <span class="badge">Problema 01</span>
+      <h4>Não fica online ou não conecta na plataforma de rastreamento</h4>
+    </div>
+    <div class="cols">
+      <div class="col">
+        <h4 class="mini">Descrição</h4>
+        <ul>
+          <li>Chip / SIM card não inserido.</li>
+          <li>Chip / SIM card mal inserido.</li>
+          <li>Sem rede ou sinal fraco de GSM/GPRS.</li>
+        </ul>
+      </div>
+      <div class="col">
+        <h4 class="mini">Solução</h4>
+        <ul>
+          <li>Verifique a posição em que o chip deve ser inserido, conforme este manual.</li>
+          <li>Verifique se seu chip está ativo e pronto para uso.</li>
+          <li>Mude o local de instalação a fim de melhorar o sinal GSM/GPRS.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="trouble">
+    <div class="head">
+      <span class="badge">Problema 02</span>
+      <h4>Sem localização, porém fica online</h4>
+    </div>
+    <div class="cols">
+      <div class="col">
+        <h4 class="mini">Descrição</h4>
+        <ul>
+          <li>Ficou online na plataforma, porém está mostrando outro local.</li>
+          <li>Problema de visada GPS.</li>
+        </ul>
+      </div>
+      <div class="col">
+        <h4 class="mini">Solução</h4>
+        <ul>
+          <li>Ligue o rastreador com o pós-chave e deixe-o fora do veículo, com visada livre, até atualizar o GPS.</li>
+          <li>Escolha um local que não tenha nada metálico entre o rastreador e o céu.</li>
+          <li>Se possível, deixe uma visada livre de 180 graus.</li>
+          <li>O rastreador precisa ficar fixo e nivelado, com os LEDs voltados para cima.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="callout info">
+    <div class="ico">i</div>
+    <div class="body">
+      <strong>Ainda com dificuldade?</strong>
+      <p>Utilize os comandos de consulta por SMS do capítulo 7 (<b>STATUS#</b>, <b>GPRSSET#</b> e <b>IMEI#</b>) para conferir o estado do equipamento e as configurações de conexão antes de acionar o suporte técnico.</p>
+    </div>
+  </div>
+
+  <footer class="page-foot">
+    <div>5 · Solução de problemas</div>
+    <div class="num">10</div>
+  </footer>
+</section>
+
+<!-- ══════════════════════ 6 · ESPECIFICAÇÕES TÉCNICAS ═══ -->
+<section class="page">
+  <header class="page-head">
+    <div class="brand"><span class="dot"></span> OneBlock 4G · Manual do Usuário</div>
+    <div class="tag">Capítulo 6</div>
+  </header>
+
+  <div class="section-title">
+    <div class="n">6</div>
+    <div>
+      <h2>Especificações técnicas</h2>
+      <p class="lead">OneBlock 4G · Rastreador GPS / GPRS / 4G / LTE</p>
+    </div>
+  </div>
+
+  <table class="data compact">
+    <thead>
+      <tr><th>Característica</th><th>Especificação</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="k">Modelo</td><td>4G / 2G</td></tr>
+      <tr><td class="k">Modem</td><td>SIMCOM A7670SA</td></tr>
+      <tr><td class="k">Frequências de rede GSM</td><td>850 / 900 / 1800 / 1900 MHz</td></tr>
+      <tr><td class="k">Bandas de rede LTE-FDD</td><td>B1 / B2 / B3 / B4 / B5 / B7 / B8 / B28 / B66</td></tr>
+      <tr><td class="k">Bateria interna</td><td>150 mAh</td></tr>
+      <tr><td class="k">Tensão de entrada</td><td>DC 9 a 90 volts</td></tr>
+      <tr><td class="k">Tamanho</td><td>80 × 39 × 17 mm</td></tr>
+      <tr><td class="k">Saídas</td><td>1 saída negativa para bloqueio e desbloqueio</td></tr>
+      <tr><td class="k">Entradas</td><td>1 entrada positiva pós-chave ACC+</td></tr>
+      <tr><td class="k">Cartão SIM</td><td>Slot para micro chip / SIM card</td></tr>
+      <tr><td class="k">Antenas</td><td>GPS e GSM internas</td></tr>
+      <tr><td class="k">Configuração</td><td>Via SMS e plataforma</td></tr>
+      <tr><td class="k">Indicadores</td><td>3 LEDs / luzes de status: energia, GPS e GSM</td></tr>
+      <tr><td class="k">Transmissão de posições</td><td>Posições temporizadas configuráveis e envio de posições por ângulo</td></tr>
+      <tr><td class="k">Alarmes</td><td>Corte de energia · bateria interna fraca · vibração e movimento · excesso de velocidade</td></tr>
+      <tr><td class="k">Bateria interna</td><td>Chave on/off</td></tr>
+      <tr><td class="k">Economia de energia</td><td>Modo sleep com desligamento de LEDs</td></tr>
+    </tbody>
+  </table>
+
+  <div class="grid-3 mt-6">
+    <div class="card tint" style="text-align:center">
+      <div class="muted" style="font-size:7pt;letter-spacing:.12em;text-transform:uppercase;font-weight:700">Conexão do chicote</div>
+      <div style="font-weight:800;font-size:11pt;margin-top:1mm">4 fios</div>
+      <div class="muted" style="font-size:8pt">Vermelho · Preto · Laranja · Amarelo</div>
+    </div>
+    <div class="card tint" style="text-align:center">
+      <div class="muted" style="font-size:7pt;letter-spacing:.12em;text-transform:uppercase;font-weight:700">Standby dos LEDs</div>
+      <div style="font-weight:800;font-size:11pt;margin-top:1mm">≈ 4 minutos</div>
+      <div class="muted" style="font-size:8pt">Apagam para economizar energia</div>
+    </div>
+    <div class="card tint" style="text-align:center">
+      <div class="muted" style="font-size:7pt;letter-spacing:.12em;text-transform:uppercase;font-weight:700">Bloqueio por relé</div>
+      <div style="font-weight:800;font-size:11pt;margin-top:1mm">12 V / 24 V</div>
+      <div class="muted" style="font-size:8pt">Carros e motos / caminhões</div>
+    </div>
+  </div>
+
+  <footer class="page-foot">
+    <div>6 · Especificações técnicas</div>
+    <div class="num">11</div>
+  </footer>
+</section>
+
+<!-- ═══════════════════ 7 · CONFIGURAÇÕES VIA SMS (1/2) ═══ -->
+<section class="page">
+  <header class="page-head">
+    <div class="brand"><span class="dot"></span> OneBlock 4G · Manual do Usuário</div>
+    <div class="tag">Capítulo 7</div>
+  </header>
+
+  <div class="section-title">
+    <div class="n">7</div>
+    <div>
+      <h2>Configurações via SMS</h2>
+      <p class="lead">Comandos de rede, servidor, transmissão e bloqueio</p>
+    </div>
+  </div>
+
+  <h3 class="sub mt-0"><span class="idx">7.1</span> Rede e servidor</h3>
+
+  <div class="cmd-group">
+    <h4>APN, usuário e senha</h4>
+    <div class="cmd">
+      <div class="row"><div class="label">Comando primário</div><div class="value primary">APN,TIM.BR,TIM,TIM#</div></div>
+      <div class="row"><div class="label">Comando secundário</div><div class="value">SZCS#APN=cmnet#USERPPP=666#PWPPP=123</div></div>
+    </div>
+  </div>
+
+  <div class="cmd-group">
+    <h4>IP e porta da plataforma</h4>
+    <div class="cmd">
+      <div class="row"><div class="label">Comando primário</div><div class="value primary">SERVER,0,45.55.218.97,6023,0#</div></div>
+      <div class="row"><div class="label">Comando secundário</div><div class="value">SZCS#SERVIP=168.119.25.88#SERVPORT=6023</div></div>
+    </div>
+  </div>
+
+  <div class="cmd-group">
+    <h4>DNS e porta da plataforma</h4>
+    <div class="cmd">
+      <div class="row"><div class="label">Comando primário</div><div class="value primary">SERVER,1,DNS.exemplo.com,6023,0#</div></div>
+      <div class="row"><div class="label">Comando secundário</div><div class="value">SZCS#SERVIP=168.119.25.88#SERVPORT=6023</div></div>
+    </div>
+  </div>
+
+  <h3 class="sub"><span class="idx">7.2</span> Fuso horário e transmissão</h3>
+
+  <div class="cmd-group">
+    <h4>Fuso horário automático</h4>
+    <div class="cmd">
+      <div class="row"><div class="label">Exemplo</div><div class="value primary">GMT,W,0,0#</div></div>
+      <div class="note">Configura o <i>time zone</i> para automático, ou seja, a plataforma é quem ajusta o fuso horário.</div>
+    </div>
+  </div>
+
+  <div class="cmd-group">
+    <h4>Posições temporizadas</h4>
+    <div class="cmd">
+      <div class="cmd-title">TIMER,ignição on,ignição off#&nbsp;&nbsp;<span class="muted">(tempo em segundos)</span></div>
+      <div class="row"><div class="label">Exemplo</div><div class="value primary">TIMER,60,3600#</div></div>
+      <div class="note">Configura a transmissão a cada <b>60 segundos</b> (de 1 em 1 minuto) com a ACC on (ignição ligada) e a transmissão a cada <b>3600 segundos</b> (1 hora) com a ACC off (ignição desligada).</div>
+    </div>
+  </div>
+
+  <footer class="page-foot">
+    <div>7.1 – 7.2 · Configurações via SMS</div>
+    <div class="num">12</div>
+  </footer>
+</section>
+
+<!-- ═══════════════════ 7 · CONFIGURAÇÕES VIA SMS (2/3) ═══ -->
+<section class="page">
+  <header class="page-head">
+    <div class="brand"><span class="dot"></span> OneBlock 4G · Manual do Usuário</div>
+    <div class="tag">Capítulo 7</div>
+  </header>
+
+  <h3 class="sub mt-0"><span class="idx">7.2</span> Fuso horário e transmissão <span class="muted" style="font-weight:500">(continuação)</span></h3>
+
+  <div class="cmd-group">
+    <h4>Envio de pacotes completos</h4>
+    <div class="cmd">
+      <div class="cmd-title">HBT,SEGUNDOS,SEGUNDOS#</div>
+      <div class="row"><div class="label">Exemplo</div><div class="value primary">HBT,1800,1800#</div></div>
+      <div class="note">Configura o envio de pacote de 1800 em 1800 segundos, ou seja, a cada <b>30 minutos</b>.</div>
+    </div>
+  </div>
+
+  <div class="cmd-group">
+    <h4>Ajuste do modo sleep</h4>
+    <div class="cmd">
+      <div class="cmd-title">SZCS#SLEEPT=&nbsp;Minutos</div>
+      <div class="row"><div class="label">Exemplo</div><div class="value primary">SZCS#SLEEPT=3</div></div>
+      <div class="note">Configura o equipamento para entrar em modo sleep após desligar o pós-chave ou ficar parado por <b>3 minutos</b>.</div>
+    </div>
+  </div>
+
+  <h3 class="sub"><span class="idx">7.3</span> Manutenção e bloqueio</h3>
+
+  <div class="cmd-group">
+    <h4>Reset / reboot</h4>
+    <div class="cmd">
+      <div class="row"><div class="label">Comando</div><div class="value primary">RESET#</div></div>
+      <div class="note">Este comando reinicia o rastreador somente, a fim de forçar uma nova conexão.</div>
+    </div>
+  </div>
+
+  <div class="cmd-group">
+    <h4>Bloqueio</h4>
+    <div class="cmd">
+      <div class="row"><div class="label">Comando</div><div class="value primary">RELAY,1#</div></div>
+      <div class="note">Este comando <b>ativa</b> a saída 1, que por padrão é utilizada para bloqueio.</div>
+    </div>
+    <div class="callout warn" style="margin:2mm 0 0">
+      <div class="ico">!</div>
+      <div class="body">
+        <strong>Nota</strong>
+        <p>Este comando efetua o bloqueio somente se o rastreador estiver com GPS válido e velocidade abaixo de 20 quilômetros por hora.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="cmd-group">
+    <h4>Desbloqueio</h4>
+    <div class="cmd">
+      <div class="row"><div class="label">Comando</div><div class="value primary">RELAY,#</div></div>
+      <div class="note">Este comando <b>desativa</b> a saída 1, que por padrão é utilizada para bloqueio.</div>
+    </div>
+  </div>
+
+  <footer class="page-foot">
+    <div>7.2 – 7.3 · Configurações via SMS</div>
+    <div class="num">13</div>
+  </footer>
+</section>
+
+<!-- ═══════════════════ 7 · CONFIGURAÇÕES VIA SMS (3/3) ═══ -->
+<section class="page">
+  <header class="page-head">
+    <div class="brand"><span class="dot"></span> OneBlock 4G · Manual do Usuário</div>
+    <div class="tag">Capítulo 7</div>
+  </header>
+
+  <h3 class="sub mt-0"><span class="idx">7.3</span> Manutenção e bloqueio <span class="muted" style="font-weight:500">(continuação)</span></h3>
+
+  <div class="cmd-group">
+    <h4>Ajuste para bloqueio instantâneo</h4>
+    <div class="cmd">
+      <div class="row"><div class="label">Comando</div><div class="value primary">SZCS#SOURCE_OFF_TYPE=1</div></div>
+      <div class="note">Após enviar esse comando, o rastreador irá efetuar o bloqueio sem validação de GPS e velocidade.</div>
+    </div>
+  </div>
+
+  <div class="cmd-group">
+    <h4>Ignição virtual</h4>
+    <div class="cmd">
+      <div class="row"><div class="label">Ativar</div><div class="value primary">SZCS#ACCLINE=0</div></div>
+      <div class="row"><div class="label">Desativar</div><div class="value">SZCS#ACCLINE=1</div></div>
+    </div>
+  </div>
+
+  <h3 class="sub"><span class="idx">7.4</span> Consultas por SMS</h3>
+  <p class="muted">Se o chip utilizado tiver retorno de SMS, seguem as consultas disponíveis:</p>
+
+  <div class="query-grid">
+    <div class="query"><code>STATUS#</code><span>Verificação de status do rastreador</span></div>
+    <div class="query"><code>GPRSSET#</code><span>Verificação de configurações e conexão</span></div>
+    <div class="query"><code>IMEI#</code><span>Retorno com o IMEI do rastreador</span></div>
+    <div class="query"><code>TIMER#</code><span>Confere a configuração de posições temporizadas</span></div>
+    <div class="query"><code>GMT#</code><span>Confere a configuração de fuso horário GMT</span></div>
+  </div>
+
+  <div class="callout info mt-6">
+    <div class="ico">i</div>
+    <div class="body">
+      <strong>Suporte técnico</strong>
+      <p>Neste manual constam os comandos SMS considerados essenciais para o bom funcionamento do equipamento. Na necessidade de outras funcionalidades, contate o suporte técnico.</p>
+    </div>
+  </div>
+
+  <footer class="page-foot">
+    <div>7 · Configurações via SMS</div>
+    <div class="num">14</div>
+  </footer>
+</section>
+
+<!-- ═══════════════════════════════════════════════ CONTRACAPA ═══ -->
+<section class="page backcover">
+  <div class="mark">
+    <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 21.5s-7.5-5.6-7.5-11.2A7.5 7.5 0 0 1 19.5 10.3c0 5.6-7.5 11.2-7.5 11.2z"/>
+      <circle cx="12" cy="10.2" r="2.8"/>
+    </svg>
+  </div>
+
+  <h2>Rastreador GPS / GPRS / 4G / LTE</h2>
+  <p>Manual do Usuário · OneBlock 4G</p>
+
+  <div class="divider"></div>
+
+  <p style="font-size:10pt">Por favor! Leia este manual de instruções<br>e instalação com atenção.</p>
+
+  <div class="meta" style="margin-top:14mm">
+    <div><span>Modelo</span>OneBlock 4G</div>
+    <div><span>Rede</span>4G / 2G · LTE</div>
+    <div><span>Alimentação</span>DC 9–90 V</div>
+  </div>
+</section>
+
+</body>
+</html>
