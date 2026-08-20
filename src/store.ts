@@ -1,6 +1,7 @@
 import { randomUUID } from "node:crypto";
 import { mkdirSync, readFileSync, renameSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
+import { addDays, todayInTimeZone } from "./dates.ts";
 import { DEFAULT_MESSAGE_TEXT, type Charge, type Client, type MessageLog, type Settings, type StoreData } from "./types.ts";
 
 export function createStore(filePath: string) {
@@ -158,12 +159,13 @@ export function createStore(filePath: string) {
         notes: "Cliente de exemplo — some quando sincronizar o Asaas.",
       });
 
+      const today = todayInTimeZone();
       this.upsertAsaasCharge({
         asaasPaymentId: "pay_demo_ana",
         asaasCustomerId: ana.asaasCustomerId,
         clientId: ana.id,
         amountCents: 14990,
-        dueDate: "2026-08-22",
+        dueDate: addDays(today, 3),
         description: "Mensalidade agosto",
         invoiceUrl: "https://www.asaas.com/i/exemplo-ana",
         billingType: "PIX",
@@ -174,7 +176,7 @@ export function createStore(filePath: string) {
         asaasCustomerId: bruno.asaasCustomerId,
         clientId: bruno.id,
         amountCents: 3990,
-        dueDate: "2026-08-10",
+        dueDate: addDays(today, -3),
         description: "Plano mensal em atraso",
         invoiceUrl: "https://www.asaas.com/i/exemplo-bruno",
         billingType: "BOLETO",
