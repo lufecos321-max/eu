@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cobrança WhatsApp + Asaas</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div id="login" class="login hidden">
+      <form id="login-form" class="card login-card">
+        <p class="eyebrow">Painel</p>
+        <h1>Cobrança no WhatsApp</h1>
+        <p class="muted">Integração com Asaas: puxa quem vai vencer e envia sozinho.</p>
+        <label>
+          Senha do painel
+          <input id="token" type="password" autocomplete="current-password" required />
+        </label>
+        <button type="submit">Entrar</button>
+        <p id="login-error" class="error"></p>
+      </form>
+    </div>
+
+    <div id="app" class="hidden">
+      <header class="top">
+        <div>
+          <p class="eyebrow">Asaas + WhatsApp</p>
+          <h1>Cobranças automáticas</h1>
+        </div>
+        <div class="top-actions">
+          <span id="asaas-badge" class="badge">Asaas</span>
+          <span id="whatsapp-badge" class="badge">WhatsApp</span>
+          <button id="sync" type="button">Sincronizar e enviar</button>
+        </div>
+      </header>
+
+      <section id="alerts"></section>
+
+      <section class="stats" id="stats"></section>
+
+      <section class="grid">
+        <article class="card">
+          <div class="card-head">
+            <h2>Fila do Asaas</h2>
+            <p class="muted">Pendentes, a vencer e atrasadas.</p>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Cliente</th>
+                  <th>Valor</th>
+                  <th>Vencimento</th>
+                  <th>Status</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody id="charges"></tbody>
+            </table>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <h2>Regras automáticas</h2>
+            <p class="muted">O bot busca no Asaas e dispara no WhatsApp.</p>
+          </div>
+          <form id="settings-form" class="form">
+            <label>
+              Avisar quantos dias antes
+              <input id="remindBeforeDays" type="number" min="0" max="30" />
+            </label>
+            <label>
+              Reenviar atraso a cada (dias)
+              <input id="overdueEveryDays" type="number" min="1" max="30" />
+            </label>
+            <label class="check">
+              <input id="autoSendEnabled" type="checkbox" />
+              Enviar automaticamente às 9h
+            </label>
+            <label>
+              Nome do modelo WhatsApp
+              <input id="templateName" />
+            </label>
+            <label>
+              Texto (modo sessão / simulação)
+              <textarea id="messageText" rows="8"></textarea>
+            </label>
+            <button type="submit">Salvar regras</button>
+          </form>
+        </article>
+      </section>
+
+      <article class="card">
+        <h2>Envios recentes</h2>
+        <ul id="logs" class="logs"></ul>
+      </article>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
